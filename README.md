@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 
 😊 Pronouns: she/her
 
-🌱 I’m currently learning: Django and Golang.
+🌱 I’m currently learning: Typescript.
 
 ⚡ Fun fact: I speak 5 languages.
 
